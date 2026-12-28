@@ -12,6 +12,8 @@
 
 # testing
 /coverage
+/test-results/
+/playwright-report/
 
 # next.js
 /.next/
@@ -21,6 +23,7 @@
 /build
 
 # misc
+.per-hama/
 .DS_Store
 *.pem
 

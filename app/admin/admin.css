@@ -1,0 +1,45 @@
+.login { min-height: 100svh; display: grid; gap: 26px; place-content: center; justify-items: center; padding: 16px; background: radial-gradient(ellipse at top right,#f7dfc4,transparent 50%), var(--cream); }
+.login-card { background: white; padding: clamp(20px,4vw,36px); width: min(91vw, 445px); border-radius: 20px; box-shadow: 0 8px 32px #43130b0e; border: 1px solid var(--line); }
+.login-card h1 { color: var(--wine-dark); font-size: 24px; text-align: center; margin-bottom: 10px; }
+.login-card .primary { margin-top: 8px; }
+.admin { padding-bottom: 60px; }
+.admin .nav-content { border-bottom: 1px solid var(--line); }
+.admin-btn, .return-link, .admin-actions, .admin-title, .admin-tools, .admin-success, .edit-category, .admin-filters, .edit-buttons { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.admin-btn, .return-link { color: var(--wine); font-size: 15px; justify-content: center; font-weight: 500; }
+.admin-btn { background: white; border: 1px solid #e6d9d3; min-height: 44px; border-radius: 11px; padding: 7px 15px; }
+.admin-btn:hover, .return-link:hover { background: #f4e9e2; }
+.admin-title, .admin-tools { justify-content: space-between; margin: 28px 0 16px; }
+.admin-title h1 { font-size: 30px; color: var(--wine-dark); }
+.admin-tools { border-top: 1px solid var(--line); padding-top: 20px; }
+.admin-tools .search-box { height: 44px; width: min(100%, 360px); }
+.admin-filters { margin-bottom: 20px; justify-content: space-between; }
+.admin .categories { max-width: 100%; }
+.admin .categories button { font-size: 15px; padding-inline: 16px; height: 40px; }
+.danger { color: #b92930; }
+.admin .product h2 { font-size: 18px; overflow-wrap: anywhere; }
+.edit-buttons { flex-wrap: nowrap; }
+.edit-buttons .admin-btn { min-height: 40px; padding-inline: 10px; }
+.edit-buttons .admin-btn:first-child { flex: 1; }
+.admin-error, .admin-success { padding: 10px 14px; border-radius: 12px; color: #981638; background: #fff0ef; font-size: 15px; }
+.admin-success { color: #26654a; background: #ebf6ef; margin-top: 16px; }
+.editor { padding: 20px; }
+.upload { position: relative; display: flex; gap: 15px; justify-content: center; align-items: center; background: var(--cream); color: var(--wine); padding: 12px; border-radius: 14px; border: 1px dashed #ceb8a9; }
+.upload img { object-fit: contain; border-radius: 8px; }
+.upload span { display: grid; justify-items: center; }
+.upload input { position: absolute; inset: 0; height: 100%; opacity: 0; cursor: pointer; }
+.upload:focus-within { outline: 2px solid var(--gold); }
+.two-fields { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.two-fields button { padding-inline: 7px; font-size: 15px; }
+.spin { animation: spin .75s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media(max-width:620px) {
+  .admin-title h1 { font-size: 23px; }
+  .admin .admin-btn, .admin .primary { font-size: 14px; gap: 5px; padding-inline: 9px; }
+  .admin-actions>* { flex: 1 0 auto; }
+  .admin-tools .search-box { width: 100%; }
+  .admin .product h2 { font-size: 15px; }
+  .edit-buttons { margin-top: 8px; gap: 5px; }
+  .edit-buttons .admin-btn { padding-inline: 5px; font-size: 13px; }
+  .admin .product .card-info { padding: 9px; }
+  .editor { padding: 15px; }
+}

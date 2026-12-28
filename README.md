@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PER HAMA | عەترەکانی پەر حەمە
 
-## Getting Started
+مینیوی کوردیی عەترەکان لە [پەڕەی سەرەکی](http://127.0.0.1:3000) و پانێڵی بەڕێوەبردن لە [پەڕەی بەڕێوەبەر](http://127.0.0.1:3000/admin) دەکرێتەوە کاتێک سێرڤەری ناوخۆیی کار دەکات.
 
-First, run the development server:
+## بەڕێوەبردنی دووکان
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+١. لە خوارەوەی مینیو «بەڕێوەبردن» هەڵبژێرە. ناوی بەکارهێنەر و وشەی نهێنی لە فایلی `.env.local` دانراون. ئەم فایلە بڵاو مەکەرەوە.
+
+٢. دوگمەی «واتساپ» بکەرەوە و ژمارەی دووکان بپشکنە. ژمارەی سەرەتایی لە وێنەی نموونەکە وەرگیراوە. ژمارەی عێراقی بە شێوەی `07xxxxxxxxx` یان `+9647xxxxxxxxx` قبوڵ دەکرێت. هەمان ژمارە بۆ پەیوەندی و وەرگرتنی داواکاری بەکاردێت.
+
+٣. «زیادکردنی بەش» بکە و ناوێک بنووسە. بۆ گۆڕینی ناو یان سڕینەوە، سەرەتا بەشەکە هەڵبژێرە. بۆ سڕینەوەی بەشێک دەبێت عەترەکانی بگوازیتەوە یان بیانسڕیتەوە.
+
+٤. بۆ زیادکردنی عەتر، وێنەکە، ناو، نرخ بە دیناری عێراقی، قەبارە بە میلیلیتر و بەش هەڵبژێرە و پاشەکەوتی بکە. ناوی ئینگلیزی و وەسف ئارەزوومەندانەن. وێنەی JPG، PNG و WebP تا ٨ مێگابایت وەردەگیرێت. بۆ باشترین ئەنجام وێنەی پانی بە ڕێژەی ٥ بۆ ٤ بەکاربهێنە.
+
+٥. «بینینی مینیو» بکە و گۆڕانکارییەکان بپشکنە. ١٢ عەترەکەی سەرەتا وێنە، قەبارە و نرخی نموونەیان هەیە. پێش بڵاوکردنەوە بیگۆڕە بە کاڵا و نرخی ڕاستەقینە. [وێنەکانی نموونە و دەقەکانی دروستکردنیان](docs/photography.md).
+
+## داواکارییەکان
+
+کڕیار عەترەکان هەڵدەبژێرێت، ژمارەی دانەکان دیاری دەکات و ناو و ناونیشانی گەیاندن دەنووسێت. دوگمەی واتساپ پەیامێکی ئامادە بە لیستی عەتر، قەبارە، نرخ، کۆی گشتی و زانیارییەکانی گەیاندن دەکاتەوە. کڕیار خۆی لە واتساپ «ناردن» دەکات.
+
+داواکارییەکان لە واتساپ وەردەگیرێن. ناو و ناونیشانی کڕیار لە سێرڤەری مینیو پاشەکەوت ناکرێن. سەبەتە و دڵخوازەکان لە وێبگەڕی کڕیار دەمێننەوە.
+
+## کارپێکردن و بڵاوکردنەوە
+
+وەشانی بەکارهاتوو Node.js 24 و pnpm 10 ـە. لە PowerShell لە ناو فۆڵدەری پڕۆژەکە ئەمانە جێبەجێ بکە.
+
+```powershell
+pnpm.cmd install --frozen-lockfile
+pnpm.cmd dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+لە دامەزراندنێکی نوێدا، `ADMIN_USERNAME` و `ADMIN_PASSWORD` لە ژینگەی سێرڤەر یان `.env.local` دیاری بکە. وشەی نهێنیی بەتوانا و تایبەت بەکاربهێنە و دوای گۆڕینی سێرڤەرەکە دووبارە پێبکەرەوە.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+بۆ بڵاوکردنەوە، یەک سێرڤەری Node.js بە HTTPS و بۆشایی هەمیشەیی بۆ نووسینی فایل بەکاربهێنە. لە ڕێکخستنی سێرڤەر `CATALOG_DIRECTORY` بکە بە ڕێڕەوی فۆڵدەرێکی هەمیشەیی لە دەرەوەی `public`. بە شێوەی ئاسایی گۆڕانکارییەکان لە `.per-hama/catalog.json` و وێنە بارکراوەکان لە `.per-hama/photos/` هەڵدەگیرێن. کۆپییەکی پاشەکەوتی تەواوی فۆڵدەرەکە بگرە. هاستێک کە فایلەکانی دوای هەر بڵاوکردنەوەیەک دەسڕێتەوە بۆ ئەم شێوازەی هەڵگرتن گونجاو نییە.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```powershell
+pnpm.cmd build
+pnpm.cmd start
+```
 
-## Learn More
+## تاقیکردنەوە
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+دوای بیلد، `pnpm.cmd test` تاقیکردنەوەکانی Playwright بە Chrome جێبەجێ دەکات. داتای تاقیکردنەوە لە مینیوی ڕاستەقینە جیاوازە و لینکی واتساپ لە ناوخۆدا دەگیرێت. هیچ پەیامێک نانێردرێت.
